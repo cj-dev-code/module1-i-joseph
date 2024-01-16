@@ -1,0 +1,39 @@
+--------------------------------
+Important
+⚠️Files and screenshot pushed to personal github- completed assignment early
+✅Complete up to submittability.
+
+
+-----------------------
+https://classes.engineering.wustl.edu/cse330/index.php?title=HTML_and_CSS#Validation
+
+
+--------------------------------------
+Q&A:
+
+Q: Why is my css not working?
+A: don't put style tags in the included css.
+
+Q: What css properties did I experiment with?
+A: Margin, border, padding, float, boarder-radius, font-style, cursor
+
+Q: What vscode marketplace addon supports pdfs? How do I install and use it?
+A: ?
+
+---------------------------
+Grading Rubric:
+1. bday card
+    ✅Correct usage of html and css 
+    ✅experiemting with 5+ css properties in your bday card
+    ✅bday card and ddg search portal pass w3c html and css validators
+
+2. Search portal
+    ✅ddg seach portal functions
+    ✅includes text of course's regrade policy
+
+3. Account creation and Version Control
+   ✅Github Account Created
+   ✅Module 1 repo created with link provided on Piazza
+   ✅Module 1 repo created using the link provided on Piazza
+   ✅AWS Account Page Screenshot
+   ✅Files pushed to github repo using git.
